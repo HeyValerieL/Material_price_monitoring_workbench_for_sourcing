@@ -1,4 +1,1116 @@
 {
   "schemaVersion": 1,
-  "reports": {}
+  "reports": {
+    "2026-11": {
+      "month": "2026-11",
+      "generatedAt": "2026-12-18T08:11:38.238832+00:00",
+      "categories": {
+        "aluminum": {
+          "facts": [
+            {
+              "id": "output",
+              "value": 379,
+              "unit": "万吨/月",
+              "period": "2026-11",
+              "basis": "monthly",
+              "definition": "国家统计局规模以上工业企业原铝（电解铝）产量，规模以上口径为年主营业务收入2000万元及以上的工业企业。",
+              "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+              "title": "2026年11月份规模以上工业增加值增长4.6%",
+              "publishedAt": "2026-12-15",
+              "quote": "其中：原铝（电解铝）（万吨） 379 -0.6 4253 2.9",
+              "periodEvidence": "2026年11月份规模以上工业增加值增长4.6%",
+              "yoy": -0.6,
+              "yoyQuote": "其中：原铝（电解铝）（万吨） 379 -0.6 4253 2.9",
+              "mom": null,
+              "momQuote": "",
+              "comparisonDefinition": "同比为原铝（电解铝）产量与上年同月可比口径比较，按国家统计局可比统计范围计算。",
+              "label": "原铝单月产量",
+              "section": "supply",
+              "validation": "machine_checked"
+            },
+            {
+              "id": "outputYtd",
+              "value": 4253,
+              "unit": "万吨",
+              "period": "2026-01/2026-11",
+              "basis": "ytd",
+              "definition": "国家统计局规模以上工业企业原铝（电解铝）1—11月累计产量。",
+              "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+              "title": "2026年11月份规模以上工业增加值增长4.6%",
+              "publishedAt": "2026-12-15",
+              "quote": "其中：原铝（电解铝）（万吨） 379 -0.6 4253 2.9",
+              "periodEvidence": "2026年11月份规模以上工业增加值增长4.6%",
+              "yoy": 2.9,
+              "yoyQuote": "其中：原铝（电解铝）（万吨） 379 -0.6 4253 2.9",
+              "mom": null,
+              "momQuote": "",
+              "comparisonDefinition": "同比为1—11月累计产量与上年同期可比口径比较。",
+              "label": "原铝年初至今累计产量",
+              "section": "supply",
+              "validation": "machine_checked"
+            },
+            {
+              "id": "electronics",
+              "value": 531,
+              "unit": "亿块/月",
+              "period": "2026-11",
+              "basis": "monthly",
+              "definition": "国家统计局规模以上工业企业集成电路产量。",
+              "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+              "title": "2026年11月份规模以上工业增加值增长4.6%",
+              "publishedAt": "2026-12-15",
+              "quote": "集成电路（亿块） 531 15.3 5508 22.2",
+              "periodEvidence": "2026年11月份规模以上工业增加值增长4.6%",
+              "yoy": 15.3,
+              "yoyQuote": "集成电路（亿块） 531 15.3 5508 22.2",
+              "mom": null,
+              "momQuote": "",
+              "comparisonDefinition": "同比为当月产量与上年同月可比口径比较。",
+              "label": "集成电路产量",
+              "section": "demand",
+              "validation": "machine_checked"
+            }
+          ],
+          "policies": [],
+          "missing": [
+            "price",
+            "outputPriorYear",
+            "building",
+            "applianceRetail",
+            "auto",
+            "stock",
+            "alumina",
+            "powerShandong",
+            "powerInnerMongolia",
+            "powerXinjiang",
+            "powerYunnan",
+            "primaryImport",
+            "primaryExport",
+            "aluminumExport",
+            "pmi",
+            "newOrders"
+          ],
+          "rejected": [],
+          "sourceHashes": {
+            "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1": "6bb506c1564a258befa24fcfd8a8c27a1f99f114f4b6e0fded73314304c86e9f"
+          },
+          "resolvedRejections": [],
+          "missingDetails": [
+            {
+              "id": "price",
+              "label": "A00铝锭当月下旬价格代理",
+              "status": "not_found_in_checked_sources",
+              "publicationState": "unconfirmed",
+              "reason": "在本次有限补查中未取得通过核验的目标月份数值，不能据此断言尚未发布",
+              "attemptedUrls": [
+                "https://www.stats.gov.cn/sj/zxfb/202611/t20261103_1965738.html",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://www.stats.gov.cn/zt_18555/ztsj/jzgj/jzsc2024/202503/P020250314342446804058.pdf#32",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202609/t20260915_1965308.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261123_1965935.html#1",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 铝 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 铝 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn"
+              ]
+            },
+            {
+              "id": "outputPriorYear",
+              "label": "原铝去年全年产量",
+              "status": "not_found_in_checked_sources",
+              "publicationState": "unconfirmed",
+              "reason": "在本次有限补查中未取得通过核验的目标月份数值，不能据此断言尚未发布",
+              "attemptedUrls": [
+                "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://www.stats.gov.cn/zt_18555/ztsj/jzgj/jzsc2024/202503/P020250314342446804058.pdf#32",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202609/t20260915_1965308.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261123_1965935.html#1",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html#1",
+                "https://www.stats.gov.cn/zt_18555/ztsj/jzgj/jzsc2024/202503/P020250314342446804058.pdf#33",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202609/t20260915_1965308.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202610/t20261019_1965617.html#1",
+                "https://price.mofcom.gov.cn/article/yjzx/hyzx/hskc/202611/65562.html#1",
+                "https://price.mofcom.gov.cn/article/yjzx/hyzx/hskc/202611/65563.html#1",
+                "https://price.mofcom.gov.cn/article/yjzx/hyzx/hskc/202606/64792.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 铝 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 铝 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn",
+                "2026年11月 原铝产量 site:stats.gov.cn",
+                "2026年11月 原铝产量 site:gov.cn"
+              ]
+            },
+            {
+              "id": "building",
+              "label": "房屋竣工面积",
+              "status": "calculation_required",
+              "publicationState": "unconfirmed",
+              "reason": "累计差分仍需核验四项输入",
+              "attemptedUrls": [
+                "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261116_1965840.html",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://www.stats.gov.cn/zt_18555/ztsj/jzgj/jzsc2024/202503/P020250314342446804058.pdf#32",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202609/t20260915_1965308.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261123_1965935.html#1",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 铝 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 铝 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn"
+              ]
+            },
+            {
+              "id": "applianceRetail",
+              "label": "家电音像零售额",
+              "status": "not_found_in_checked_sources",
+              "publicationState": "unconfirmed",
+              "reason": "在本次有限补查中未取得通过核验的目标月份数值，不能据此断言尚未发布",
+              "attemptedUrls": [
+                "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965839.html",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://www.stats.gov.cn/zt_18555/ztsj/jzgj/jzsc2024/202503/P020250314342446804058.pdf#32",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202609/t20260915_1965308.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261123_1965935.html#1",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 铝 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 铝 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn"
+              ]
+            },
+            {
+              "id": "auto",
+              "label": "汽车产量",
+              "status": "not_found_in_checked_sources",
+              "publicationState": "unconfirmed",
+              "reason": "在本次有限补查中未取得通过核验的目标月份数值，不能据此断言尚未发布",
+              "attemptedUrls": [
+                "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965842.html",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://www.stats.gov.cn/zt_18555/ztsj/jzgj/jzsc2024/202503/P020250314342446804058.pdf#32",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202609/t20260915_1965308.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261123_1965935.html#1",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 铝 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 铝 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn"
+              ]
+            },
+            {
+              "id": "stock",
+              "label": "铝锭社会库存月末值",
+              "status": "not_found_in_checked_sources",
+              "publicationState": "unconfirmed",
+              "reason": "在本次有限补查中未取得通过核验的目标月份数值，不能据此断言尚未发布",
+              "attemptedUrls": [
+                "https://hq.smm.cn/aluminum/content/104140206",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://www.stats.gov.cn/zt_18555/ztsj/jzgj/jzsc2024/202503/P020250314342446804058.pdf#32",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202609/t20260915_1965308.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261123_1965935.html#1",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html#1",
+                "https://www.smm.cn/report/detail/6753#1",
+                "https://news.smm.cn/live/detail/6DFQRMGIGTSHKW6CGDDEVDMV64ONAJZ7BEMJAWI#1",
+                "https://www.smm.cn/report/detail/6723#1",
+                "https://news.smm.cn/live/detail/6FUF5BQS4FVIJDKCT37EGAW2MDRBU4ESQRBGWLQ#1",
+                "https://list1.m.mysteel.com/zhishi/gnzlxhjgb.html#1",
+                "https://news.mysteel.com/a/26112610/67DD3D06A9C36BD0.html#1",
+                "https://www.mysteel.com/hot/1341478.html#1",
+                "https://www.mysteel.com/hot/1345779.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 铝 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 铝 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn",
+                "2026年11月 铝锭 社会库存 月末 site:smm.cn",
+                "2026年11月 铝锭 社会库存 月末 site:mysteel.com"
+              ]
+            },
+            {
+              "id": "alumina",
+              "label": "氧化铝国内现货月均价",
+              "status": "not_found_in_checked_sources",
+              "publicationState": "unconfirmed",
+              "reason": "在本次有限补查中未取得通过核验的目标月份数值，不能据此断言尚未发布",
+              "attemptedUrls": [
+                "https://youse.mysteel.com/a/26093016/3475A218AC76AFCA.html",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://www.stats.gov.cn/zt_18555/ztsj/jzgj/jzsc2024/202503/P020250314342446804058.pdf#32",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202609/t20260915_1965308.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261123_1965935.html#1",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 铝 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 铝 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn"
+              ]
+            },
+            {
+              "id": "powerShandong",
+              "label": "山东代理购电价格分项",
+              "status": "not_found_in_checked_sources",
+              "publicationState": "unconfirmed",
+              "reason": "在本次有限补查中未取得通过核验的目标月份数值，不能据此断言尚未发布",
+              "attemptedUrls": [
+                "https://energydc.cn/policy/shandong/2026-10/fef4ddf4-bb12-11f1-959b-ce30ac533824",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://www.stats.gov.cn/zt_18555/ztsj/jzgj/jzsc2024/202503/P020250314342446804058.pdf#32",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202609/t20260915_1965308.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261123_1965935.html#1",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 铝 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 铝 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn"
+              ]
+            },
+            {
+              "id": "powerInnerMongolia",
+              "label": "蒙西代理购电价格分项",
+              "status": "not_found_in_checked_sources",
+              "publicationState": "unconfirmed",
+              "reason": "在本次有限补查中未取得通过核验的目标月份数值，不能据此断言尚未发布",
+              "attemptedUrls": [
+                "https://energydc.cn/policy/mengxi-grid/2026-10/01aa8f0f-bb4a-11f1-959b-ce30ac533824",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://www.stats.gov.cn/zt_18555/ztsj/jzgj/jzsc2024/202503/P020250314342446804058.pdf#32",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202609/t20260915_1965308.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261123_1965935.html#1",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 铝 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 铝 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn"
+              ]
+            },
+            {
+              "id": "powerXinjiang",
+              "label": "新疆代理购电价格分项",
+              "status": "not_found_in_checked_sources",
+              "publicationState": "unconfirmed",
+              "reason": "在本次有限补查中未取得通过核验的目标月份数值，不能据此断言尚未发布",
+              "attemptedUrls": [
+                "https://energydc.cn/policy/xinjiang/2026-10/a24ac153-bbb0-11f1-a54e-ae2e08d0762d",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://www.stats.gov.cn/zt_18555/ztsj/jzgj/jzsc2024/202503/P020250314342446804058.pdf#32",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202609/t20260915_1965308.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261123_1965935.html#1",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 铝 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 铝 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn"
+              ]
+            },
+            {
+              "id": "powerYunnan",
+              "label": "云南代理购电价格分项",
+              "status": "unreadable",
+              "publicationState": "unconfirmed",
+              "reason": "在本次有限补查中未取得通过核验的目标月份数值，不能据此断言尚未发布",
+              "attemptedUrls": [
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://www.stats.gov.cn/zt_18555/ztsj/jzgj/jzsc2024/202503/P020250314342446804058.pdf#32",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202609/t20260915_1965308.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261123_1965935.html#1",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 铝 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 铝 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn"
+              ]
+            },
+            {
+              "id": "primaryImport",
+              "label": "原铝进口",
+              "status": "not_found_in_checked_sources",
+              "publicationState": "unconfirmed",
+              "reason": "在本次有限补查中未取得通过核验的目标月份数值，不能据此断言尚未发布",
+              "attemptedUrls": [
+                "https://news.smm.cn/news/104166685",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://www.stats.gov.cn/zt_18555/ztsj/jzgj/jzsc2024/202503/P020250314342446804058.pdf#32",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202609/t20260915_1965308.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261123_1965935.html#1",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html#1",
+                "https://news.smm.cn/keywords/%e5%8e%9f%e9%93%9d?page=1&field=1#2",
+                "https://news.smm.cn/keywords/%20?page=597#1",
+                "https://news.smm.cn/l/94/pid/21/pages/4#2"
+              ],
+              "queries": [
+                "2026年11月 工业生产 铝 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 铝 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn",
+                "2026年11月 原铝 未锻轧铝及铝材 进口 出口 海关 site:customs.gov.cn",
+                "2026年11月 原铝 未锻轧铝及铝材 进口 出口 海关 site:smm.cn"
+              ]
+            },
+            {
+              "id": "primaryExport",
+              "label": "原铝出口",
+              "status": "not_found_in_checked_sources",
+              "publicationState": "unconfirmed",
+              "reason": "在本次有限补查中未取得通过核验的目标月份数值，不能据此断言尚未发布",
+              "attemptedUrls": [
+                "https://news.smm.cn/news/104166685",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://www.stats.gov.cn/zt_18555/ztsj/jzgj/jzsc2024/202503/P020250314342446804058.pdf#32",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202609/t20260915_1965308.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261123_1965935.html#1",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html#1",
+                "https://news.smm.cn/keywords/%e5%8e%9f%e9%93%9d?page=1&field=1#2",
+                "https://news.smm.cn/keywords/%20?page=597#1",
+                "https://news.smm.cn/l/94/pid/21/pages/4#2"
+              ],
+              "queries": [
+                "2026年11月 工业生产 铝 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 铝 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn",
+                "2026年11月 原铝 未锻轧铝及铝材 进口 出口 海关 site:customs.gov.cn",
+                "2026年11月 原铝 未锻轧铝及铝材 进口 出口 海关 site:smm.cn"
+              ]
+            },
+            {
+              "id": "aluminumExport",
+              "label": "未锻轧铝及铝材出口",
+              "status": "not_found_in_checked_sources",
+              "publicationState": "unconfirmed",
+              "reason": "在本次有限补查中未取得通过核验的目标月份数值，不能据此断言尚未发布",
+              "attemptedUrls": [
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://www.stats.gov.cn/zt_18555/ztsj/jzgj/jzsc2024/202503/P020250314342446804058.pdf#32",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202609/t20260915_1965308.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261123_1965935.html#1",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html#1",
+                "https://news.smm.cn/keywords/%e5%8e%9f%e9%93%9d?page=1&field=1#2",
+                "https://news.smm.cn/keywords/%20?page=597#1",
+                "https://news.smm.cn/l/94/pid/21/pages/4#2"
+              ],
+              "queries": [
+                "2026年11月 工业生产 铝 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 铝 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn",
+                "2026年11月 原铝 未锻轧铝及铝材 进口 出口 海关 site:customs.gov.cn",
+                "2026年11月 原铝 未锻轧铝及铝材 进口 出口 海关 site:smm.cn"
+              ]
+            },
+            {
+              "id": "pmi",
+              "label": "制造业PMI",
+              "status": "not_found_in_checked_sources",
+              "publicationState": "unconfirmed",
+              "reason": "在本次有限补查中未取得通过核验的目标月份数值，不能据此断言尚未发布",
+              "attemptedUrls": [
+                "https://www.stats.gov.cn/sj/zxfb/202610/t20261031_1965718.html",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://www.stats.gov.cn/zt_18555/ztsj/jzgj/jzsc2024/202503/P020250314342446804058.pdf#32",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202609/t20260915_1965308.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261123_1965935.html#1",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 铝 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 铝 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn"
+              ]
+            },
+            {
+              "id": "newOrders",
+              "label": "制造业新订单指数",
+              "status": "not_found_in_checked_sources",
+              "publicationState": "unconfirmed",
+              "reason": "在本次有限补查中未取得通过核验的目标月份数值，不能据此断言尚未发布",
+              "attemptedUrls": [
+                "https://www.stats.gov.cn/sj/zxfb/202610/t20261031_1965718.html",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://www.stats.gov.cn/zt_18555/ztsj/jzgj/jzsc2024/202503/P020250314342446804058.pdf#32",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202609/t20260915_1965308.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261123_1965935.html#1",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966084.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 铝 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 铝 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn"
+              ]
+            }
+          ],
+          "analysis": {
+            "trend": "待观察",
+            "summary": "本月仅取得供给与个别下游产量信息，缺少任何铝价、库存、氧化铝及电力成本数据，无法确认价格方向。原铝单月产量379万吨、同比下降0.6%，而1—11月累计4253万吨、同比增2.9%，显示当月同比增速较年内累计水平走弱；但无环比数据，单月同比也不足以证明减产趋势。集成电路单月产量同比增15.3%仅属局部下游信号，不能等同铝消费或库存去化。趋势维持待观察，需补齐价格与库存口径后再评估。",
+            "shortTerm": "1—3个月：缺乏可比价格，不作涨跌判断。关注原铝月度产量同比能否连续为负，以及氧化铝、电力成本与库存变化；在这些数据补齐前，对新增采购量保持条件式、短周期定价。",
+            "mediumTerm": "3—6个月：累计产量同比仍增2.9%，供给端尚未显示持续收缩；集成电路15.3%的同比增长是否传导至铝加工需求待观察，需下游订单、汽车、家电零售与铝材出口数据验证。",
+            "supportingEvidenceIds": [
+              "output",
+              "electronics"
+            ],
+            "conflictingEvidenceIds": [
+              "outputYtd"
+            ],
+            "actions": [
+              {
+                "title": "锁定确定订单的量，暂不作固定价承诺",
+                "action": "对已确定订单分批锁量，合同约定以同口径铝基准联动、分批点价或封顶可下调条款，避免在缺价阶段签固定价；条件式执行，未取得价格数据前不扩大锁量规模。",
+                "evidenceIds": [
+                  "output",
+                  "outputYtd"
+                ],
+                "adjustWhen": "一旦补齐铝价同口径月度环比与现货/期货基准，或在手订单与库存数据明确后，重估锁量节奏与定价窗口。"
+              },
+              {
+                "title": "缩短定价窗口，等待价格口径核验",
+                "action": "新增订单报价与调价窗口设为短周期，明确参考基准与复核节点，待价格类事实补入后重新定价。",
+                "evidenceIds": [
+                  "output"
+                ],
+                "adjustWhen": "价格或氧化铝、电力成本数据补充完整，或原铝月度产量同比连续两个月转负时，重议窗口长度。"
+              },
+              {
+                "title": "复核前期涨价与需求信号，暂不追随下游增长放大采购",
+                "action": "对前期已接受的价格条款按同口径基准复核，暂不因集成电路产量同比增长而扩大采购；仅在自身下游订单与交付确有确认时，按交付节奏提前锁量。",
+                "evidenceIds": [
+                  "electronics",
+                  "output"
+                ],
+                "adjustWhen": "若集成电路当月增产传导至实际铝材订单与库存去化得到数据确认，再相应提前锁量与调整批次。"
+              }
+            ],
+            "riskNote": "本月份价格、库存与成本数据全部缺失，任何涨跌判断均不成立，锁价前须先补齐同口径基准。"
+          }
+        },
+        "iron": {
+          "facts": [
+            {
+              "id": "price",
+              "value": 3173.1,
+              "unit": "元/吨",
+              "period": "2026-11-30",
+              "basis": "month_end_proxy",
+              "definition": "热轧普通板卷（4.75—11.5mm，Q235，屈服强度≥235MPa，宽度1500mm）2026年11月下旬全国流通领域批发和销售价格，单位按吨；含流通费用、利润和税费。",
+              "url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+              "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
+              "publishedAt": "2026-12-04",
+              "quote": "热轧普通板卷（ 4.75 — 11.5mm ， Q235 ） 吨 3173.1 -9.8 -0.3",
+              "periodEvidence": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
+              "yoy": null,
+              "yoyQuote": "",
+              "mom": null,
+              "momQuote": "",
+              "comparisonDefinition": "原文涨跌幅(%)为2026年11月下旬本期价格与2026年11月中旬上期价格之比，非同比；月末旬度代理环比，不代表整月均价环比。",
+              "label": "热轧普通板卷当月下旬价格代理",
+              "section": "price",
+              "validation": "machine_checked"
+            },
+            {
+              "id": "cokingCoal",
+              "value": 2150.0,
+              "unit": "元/吨",
+              "period": "2026-11-30",
+              "basis": "month_end_proxy",
+              "definition": "焦煤（主焦煤，含硫量<1%）2026年11月下旬全国流通领域批发和销售价格，单位按吨；含流通费用、利润和税费。",
+              "url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+              "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
+              "publishedAt": "2026-12-04",
+              "quote": "焦煤（主焦煤） 吨 2150.0 0.0 0.0",
+              "periodEvidence": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
+              "yoy": null,
+              "yoyQuote": "",
+              "mom": null,
+              "momQuote": "",
+              "comparisonDefinition": "原文涨跌幅(%)为2026年11月下旬本期价格与2026年11月中旬上期价格之比，非同比；月末旬度代理环比。",
+              "label": "焦煤当月下旬价格代理",
+              "section": "inputs",
+              "validation": "machine_checked"
+            },
+            {
+              "id": "coke",
+              "value": 1846.4,
+              "unit": "元/吨",
+              "period": "2026-11-30",
+              "basis": "month_end_proxy",
+              "definition": "焦炭（准一级冶金焦，12.01%≤灰分≤13.50%）2026年11月下旬全国流通领域批发和销售价格，单位按吨；含流通费用、利润和税费。",
+              "url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+              "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
+              "publishedAt": "2026-12-04",
+              "quote": "焦炭（准一级冶金焦） 吨 1846.4 -14.3 -0.8",
+              "periodEvidence": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
+              "yoy": null,
+              "yoyQuote": "",
+              "mom": null,
+              "momQuote": "",
+              "comparisonDefinition": "原文涨跌幅(%)为2026年11月下旬本期价格与2026年11月中旬上期价格之比，非同比；月末旬度代理环比。",
+              "label": "准一级冶金焦当月下旬价格代理",
+              "section": "inputs",
+              "validation": "machine_checked"
+            },
+            {
+              "id": "output",
+              "value": 6788,
+              "unit": "万吨/月",
+              "period": "2026-11",
+              "basis": "monthly",
+              "definition": "全国规模以上工业企业粗钢当月产量；规模以上工业统计范围为年主营业务收入2000万元及以上工业企业，按GB/T 4754-2017行业分类。",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html#1",
+              "title": "2026年11月份规模以上工业增加值增长4.6%",
+              "publishedAt": "2026-12-15",
+              "quote": "粗钢（万吨） 6788 -2.9 86401 -3.1",
+              "periodEvidence": "2026年11月份规模以上工业增加值增长4.6%",
+              "yoy": -2.9,
+              "yoyQuote": "粗钢（万吨） 6788 -2.9 86401 -3.1",
+              "mom": null,
+              "momQuote": "",
+              "comparisonDefinition": "同比为原文明示的粗钢产量较上年同月增速（%）；原文未披露该指标环比。",
+              "label": "粗钢单月产量",
+              "section": "supply",
+              "validation": "machine_checked"
+            },
+            {
+              "id": "outputYtd",
+              "value": 86401,
+              "unit": "万吨",
+              "period": "2026-01/2026-11",
+              "basis": "ytd",
+              "definition": "全国规模以上工业企业粗钢1—11月累计产量；规模以上工业统计范围为年主营业务收入2000万元及以上工业企业。",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html#1",
+              "title": "2026年11月份规模以上工业增加值增长4.6%",
+              "publishedAt": "2026-12-15",
+              "quote": "粗钢（万吨） 6788 -2.9 86401 -3.1",
+              "periodEvidence": "2026年11月份规模以上工业增加值增长4.6%",
+              "yoy": -3.1,
+              "yoyQuote": "粗钢（万吨） 6788 -2.9 86401 -3.1",
+              "mom": null,
+              "momQuote": "",
+              "comparisonDefinition": "同比为原文明示的1—11月累计粗钢产量较上年同期增速（%）；无环比。",
+              "label": "粗钢年初至今累计产量",
+              "section": "supply",
+              "validation": "machine_checked"
+            },
+            {
+              "id": "machineTools",
+              "value": 8,
+              "unit": "万台/月",
+              "period": "2026-11",
+              "basis": "monthly",
+              "definition": "全国规模以上工业企业金属切削机床当月产量，万台；规模以上工业统计范围为年主营业务收入2000万元及以上工业企业。",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html#1",
+              "title": "2026年11月份规模以上工业增加值增长4.6%",
+              "publishedAt": "2026-12-15",
+              "quote": "金属切削机床（万台） 8 19.4 82 11.7",
+              "periodEvidence": "2026年11月份规模以上工业增加值增长4.6%",
+              "yoy": 19.4,
+              "yoyQuote": "金属切削机床（万台） 8 19.4 82 11.7",
+              "mom": null,
+              "momQuote": "",
+              "comparisonDefinition": "同比为原文明示的当月金属切削机床产量较上年同月增速（%）；原文未披露环比。",
+              "label": "金属切削机床产量",
+              "section": "demand",
+              "validation": "machine_checked"
+            },
+            {
+              "id": "auto",
+              "value": 309.7,
+              "unit": "万辆/月",
+              "period": "2026-11",
+              "basis": "monthly",
+              "definition": "全国规模以上工业企业汽车当月产量（含新能源汽车），万辆；规模以上工业统计范围为年主营业务收入2000万元及以上工业企业。",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html#1",
+              "title": "2026年11月份规模以上工业增加值增长4.6%",
+              "publishedAt": "2026-12-15",
+              "quote": "汽车（万辆） 309.7 -12.7 2948.4 -6.0",
+              "periodEvidence": "2026年11月份规模以上工业增加值增长4.6%",
+              "yoy": -12.7,
+              "yoyQuote": "汽车（万辆） 309.7 -12.7 2948.4 -6.0",
+              "mom": null,
+              "momQuote": "",
+              "comparisonDefinition": "同比为原文明示的当月汽车产量较上年同月增速（%）；原文未披露环比。",
+              "label": "汽车产量",
+              "section": "demand",
+              "validation": "machine_checked"
+            },
+            {
+              "id": "steelExport",
+              "value": 1072.2,
+              "unit": "万吨/月",
+              "period": "2026-11",
+              "basis": "monthly",
+              "definition": "海关总署统计的当月钢材出口量，万吨/月。",
+              "url": "https://news.mysteel.com/a/26120810/6B0A631A2881A613.html#1",
+              "title": "海关总署：11月中国出口钢材1072.2万吨",
+              "publishedAt": "2026-12-08",
+              "quote": "海关总署数据显示，2026年11月中国出口钢材1072.2万吨，1-11月累计出口10621.7万吨，同比降1.4%。",
+              "periodEvidence": "海关总署数据显示，2026年11月中国出口钢材1072.2万吨，1-11月累计出口10621.7万吨，同比降1.4%。",
+              "yoy": null,
+              "yoyQuote": "",
+              "mom": null,
+              "momQuote": "",
+              "comparisonDefinition": "原文仅披露1—11月累计同比降1.4%，未披露当月同比与环比，均留空。",
+              "originalPeriodEvidence": "海关总署：11月中国出口钢材1072.2万吨",
+              "label": "钢材出口",
+              "section": "macro",
+              "validation": "machine_checked"
+            }
+          ],
+          "policies": [],
+          "missing": [
+            "outputPriorYear",
+            "building",
+            "applianceRetail",
+            "stock",
+            "oreImport",
+            "steelImport",
+            "pmi",
+            "newOrders"
+          ],
+          "rejected": [
+            {
+              "id": "stock",
+              "reason": "库存统计期证据未包含实际观察日期"
+            },
+            {
+              "id": "oreImport",
+              "reason": "引用未逐字匹配可读取原文"
+            },
+            {
+              "id": "steelImport",
+              "reason": "统计期证据未明确对应年份"
+            },
+            {
+              "id": "pmi",
+              "reason": "统计期证据未明确对应年份"
+            },
+            {
+              "id": "newOrders",
+              "reason": "引用未逐字匹配可读取原文"
+            }
+          ],
+          "sourceHashes": {
+            "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1": "496ef6e561b91bad674ce4b3b2ad051d3849f47747afac3aa551691517a45579",
+            "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html#1": "6bb506c1564a258befa24fcfd8a8c27a1f99f114f4b6e0fded73314304c86e9f",
+            "https://m.cnfin.com/wx/share?url=//m.cnfin.com/dz-lb//zixun/20261208/4506304_1.html#1": "fa6c25c87859b6b4e7faaa9d47a127b2e493f7488cab4772842d9f4d8ec770aa",
+            "https://news.mysteel.com/a/26120810/6B0A631A2881A613.html#1": "fb03314f0c19b26ff30161942ab7de7a4aa325ed9f469ff02614f43079141075",
+            "https://nenghua.mysteel.com/article/pa317aaaaaa1.html#1": "93d7f215f764485a138b6ebc01b991677b1ba32034ad3bd52a83591573003c77"
+          },
+          "resolvedRejections": [],
+          "missingDetails": [
+            {
+              "id": "outputPriorYear",
+              "label": "粗钢去年全年产量",
+              "status": "not_found_in_checked_sources",
+              "publicationState": "unconfirmed",
+              "reason": "在本次有限补查中未取得通过核验的目标月份数值，不能据此断言尚未发布",
+              "attemptedUrls": [
+                "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://data.stats.gov.cn/search.htm?s=%E9%92%A2%E9%93%81",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261215_1966090.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261123_1965935.html#2",
+                "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html#2",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/zt_18555/ztsj/jzgj/jzsc2024/202503/P020250314342446804058.pdf#32",
+                "https://gxt.ln.gov.cn/gxt/zhzx/xyxx/2026121614155516586/index.shtml",
+                "https://tr.mofcom.gov.cn/jmxw/art/2026/art_720b94eb046e4b9bb51ab38744584b97.html#1",
+                "https://czj.panjin.gov.cn/2026_12/16_14/content-586246.html"
+              ],
+              "queries": [
+                "2026年11月 工业生产 钢材 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 钢材 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn",
+                "2026年11月 粗钢产量 site:stats.gov.cn",
+                "2026年11月 粗钢产量 site:gov.cn"
+              ]
+            },
+            {
+              "id": "building",
+              "label": "房屋竣工面积",
+              "status": "calculation_required",
+              "publicationState": "unconfirmed",
+              "reason": "累计差分仍需核验四项输入",
+              "attemptedUrls": [
+                "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261116_1965840.html",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://data.stats.gov.cn/search.htm?s=%E9%92%A2%E9%93%81",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261215_1966090.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261123_1965935.html#2",
+                "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html#2",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 钢材 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 钢材 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn"
+              ]
+            },
+            {
+              "id": "applianceRetail",
+              "label": "家电音像零售额",
+              "status": "not_found_in_checked_sources",
+              "publicationState": "unconfirmed",
+              "reason": "在本次有限补查中未取得通过核验的目标月份数值，不能据此断言尚未发布",
+              "attemptedUrls": [
+                "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965839.html",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://data.stats.gov.cn/search.htm?s=%E9%92%A2%E9%93%81",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261215_1966090.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261123_1965935.html#2",
+                "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html#2",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 钢材 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 钢材 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn"
+              ]
+            },
+            {
+              "id": "stock",
+              "label": "重点企业钢材库存月末值",
+              "status": "evidence_incomplete",
+              "publicationState": "unconfirmed",
+              "reason": "库存统计期证据未包含实际观察日期",
+              "attemptedUrls": [
+                "https://www.cnfin.com/dz-lb/detail/20261106/4492370_1.html",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://data.stats.gov.cn/search.htm?s=%E9%92%A2%E9%93%81",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261215_1966090.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261123_1965935.html#2",
+                "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html#2",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://www.chinaisa.org.cn/gxportal/xfgl/portal/list.html?columnId=3238889ba0fa3aabcf28f40e537d440916a361c9170a4054f9fc43517cb58c1e#1",
+                "https://www.chinaisa.org.cn/gxportal/xfgl/portal/contentpdf.html?articleId=023b7578f1de8b59cfe6e1d85f8277e3ac1469a95704739e5c5582c5a3743b6c&columnId=2e3c87064bdfc0e43d542d87fce8bcbc8fe0463d5a3da04d7e11b4c7d692194b#1",
+                "https://www.chinaisa.org.cn/gxportal/xfgl/portal/contentpdf.html?articleId=89a3c50d384c2f143b8a68f15096021ec53064b40b48106c46affbcedf9eaee1&columnId=1b4316d9238e09c735365896c8e4f677a3234e8363e5622ae6e79a5900a76f56#1",
+                "https://m.cnfin.com/wx/share?url=//m.cnfin.com/dz-lb//zixun/20261208/4506304_1.html#1",
+                "https://m.cnfin.com/dz-lb//zixun/20261210/4506961_1.html#1",
+                "https://m.cnfin.com/dz-lb//zixun/20261109/4492682_1.html#1",
+                "https://m.cnfin.com/wx/share?url=//m.cnfin.com/hg-lb//zixun/20261204/4504606_1.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 钢材 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 钢材 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn",
+                "2026年11月 重点钢铁企业 钢材库存 月末 site:chinaisa.org.cn",
+                "2026年11月 重点钢铁企业 钢材库存 月末 site:cnfin.com"
+              ]
+            },
+            {
+              "id": "oreImport",
+              "label": "铁矿砂及精矿进口实物量",
+              "status": "evidence_incomplete",
+              "publicationState": "unconfirmed",
+              "reason": "引用未逐字匹配可读取原文",
+              "attemptedUrls": [
+                "https://news.mysteel.com/a/26111010/E44E5EE5F321C7DD.html",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://data.stats.gov.cn/search.htm?s=%E9%92%A2%E9%93%81",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261215_1966090.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261123_1965935.html#2",
+                "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html#2",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://news.mysteel.com/a/26120810/6B0A631A2881A613.html#1",
+                "https://nenghua.mysteel.com/article/pa317aaaaaa1.html#1",
+                "https://nenghua.mysteel.com/list/article/pa315aaaaaa1.html#1",
+                "https://www.mysteel.com/hot/1567308.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 钢材 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 钢材 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn",
+                "2026年11月 钢材 铁矿砂 进口 出口 海关 site:customs.gov.cn",
+                "2026年11月 钢材 铁矿砂 进口 出口 海关 site:mysteel.com"
+              ]
+            },
+            {
+              "id": "steelImport",
+              "label": "钢材进口",
+              "status": "evidence_incomplete",
+              "publicationState": "unconfirmed",
+              "reason": "统计期证据未明确对应年份",
+              "attemptedUrls": [
+                "https://news.mysteel.com/a/26111010/E44E5EE5F321C7DD.html",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://data.stats.gov.cn/search.htm?s=%E9%92%A2%E9%93%81",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261215_1966090.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261123_1965935.html#2",
+                "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html#2",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1",
+                "https://news.mysteel.com/a/26120810/6B0A631A2881A613.html#1",
+                "https://nenghua.mysteel.com/article/pa317aaaaaa1.html#1",
+                "https://nenghua.mysteel.com/list/article/pa315aaaaaa1.html#1",
+                "https://www.mysteel.com/hot/1567308.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 钢材 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 钢材 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn",
+                "2026年11月 钢材 铁矿砂 进口 出口 海关 site:customs.gov.cn",
+                "2026年11月 钢材 铁矿砂 进口 出口 海关 site:mysteel.com"
+              ]
+            },
+            {
+              "id": "pmi",
+              "label": "制造业PMI",
+              "status": "evidence_incomplete",
+              "publicationState": "unconfirmed",
+              "reason": "统计期证据未明确对应年份",
+              "attemptedUrls": [
+                "https://www.stats.gov.cn/sj/zxfb/202610/t20261031_1965718.html",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://data.stats.gov.cn/search.htm?s=%E9%92%A2%E9%93%81",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261215_1966090.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261123_1965935.html#2",
+                "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html#2",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 钢材 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 钢材 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn"
+              ]
+            },
+            {
+              "id": "newOrders",
+              "label": "制造业新订单指数",
+              "status": "evidence_incomplete",
+              "publicationState": "unconfirmed",
+              "reason": "引用未逐字匹配可读取原文",
+              "attemptedUrls": [
+                "https://www.stats.gov.cn/sj/zxfb/202610/t20261031_1965718.html",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966083.html#1",
+                "https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966113.html",
+                "https://data.stats.gov.cn/search.htm?s=%E9%92%A2%E9%93%81",
+                "https://www.stats.gov.cn/sj/sjjd/202612/t20261215_1966090.html#1",
+                "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261203_1966001.html#1",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261123_1965935.html#2",
+                "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html#2",
+                "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966080.html#1",
+                "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202502/t20250228_1958817.html#2",
+                "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966081.html#1"
+              ],
+              "queries": [
+                "2026年11月 工业生产 钢材 产量 累计 site:stats.gov.cn",
+                "2026年11月21—30日 流通领域 价格 钢材 site:stats.gov.cn",
+                "2026年11月 房屋竣工面积 家用电器音像器材 零售额 site:stats.gov.cn"
+              ]
+            }
+          ],
+          "analysis": {
+            "trend": "待观察",
+            "summary": "2026年11月下旬热轧普通板卷价格3173.1元/吨，但同比、环比均未提供，无法与上月或上年同口径比较，不能确认价格上涨或下跌。成本端焦煤2150.0元/吨、焦炭1846.4元/吨同样只有当月值，无环比可判断成本趋势。供给端粗钢11月产量6788万吨、同比-2.9%，1—11月累计86401万吨、同比-3.1%；需求端汽车产量309.7万辆、同比-12.7%，金属切削机床产量8万台、同比+19.4%，呈现分化。钢材出口1072.2万吨，但无同比环比，外需变化无法确认。库存、订单、PMI等缺失，行情方向待观察。",
+            "shortTerm": "1—3个月：价格趋势待观察。粗钢产量同比收缩与汽车产量同比下降构成偏弱线索，但金属切削机床产量同比增长形成反向支撑，且出口绝对量缺少同比环比，无法判断外需。热卷、焦煤、焦炭均无环比，不能确认成本传导方向；需等待下一月同口径价格、环比及库存订单数据。",
+            "mediumTerm": "3—6个月：待观察。当前仅有单月产量、累计同比和当月价格水平，缺少库存、铁矿进口、钢材进口、建筑、家电零售、PMI及新订单等数据，无法判断供需拐点或成本趋势。单一月度数据不能证明长期趋势。",
+            "supportingEvidenceIds": [
+              "price",
+              "output",
+              "outputYtd",
+              "auto"
+            ],
+            "conflictingEvidenceIds": [
+              "machineTools",
+              "steelExport"
+            ],
+            "actions": [
+              {
+                "title": "缩短定价窗口并分批点价",
+                "action": "对已确定的钢材或含钢件订单，暂不签长周期固定价，采用短定价窗口并分批点价；待下一月同口径价格数据确认后再调整定价节奏。",
+                "evidenceIds": [
+                  "price"
+                ],
+                "adjustWhen": "下月同口径热轧板卷价格及环比公布后复核；若出现明确单边趋势，再调整窗口长度与分批节奏。"
+              },
+              {
+                "title": "条件式锁量不锁价",
+                "action": "对交付周期较长且已确定的订单，与供应商约定锁量并设置随基准下调、分批点价或封顶且可下调条款；不超出确定订单囤货。",
+                "evidenceIds": [
+                  "output",
+                  "outputYtd",
+                  "machineTools"
+                ],
+                "adjustWhen": "若粗钢产量同比降幅扩大且金属切削机床产量同比继续增长，则提前锁量；若汽车产量同比降幅扩大，则放慢补库。"
+              },
+              {
+                "title": "暂缓原料跌幅传导重谈",
+                "action": "焦煤、焦炭与热卷均无环比，暂不因单点原料价格启动降价重谈；对确定订单设置价格复核条款，待同口径连续两期变化后再按合同计价窗口传导。",
+                "evidenceIds": [
+                  "price",
+                  "coke",
+                  "cokingCoal"
+                ],
+                "adjustWhen": "若下月同口径热卷、焦煤、焦炭出现同向连续下行且合同计价窗口匹配，再推动随基准下调；否则维持。"
+              }
+            ],
+            "riskNote": "本月价格与成本端均无同比环比，库存、订单及PMI缺失，方向判断须待下一月同口径数据核验。"
+          }
+        }
+      }
+    }
+  }
 }
